@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-rose-100 via-pink-50 to-orange-100 min-h-screen text-slate-800 antialiased overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/30 backdrop-blur-md border border-white/40 shadow-xl;
+  }
+  .glass-card {
+    @apply bg-white/50 backdrop-blur-lg border border-white/60 shadow-2xl rounded-2xl;
+  }
+  .glass-button {
+    @apply bg-white/70 hover:bg-white/90 backdrop-blur-lg transition-colors border border-white/80 shadow-md text-rose-600 rounded-full font-medium inline-flex items-center justify-center;
+  }
+}
